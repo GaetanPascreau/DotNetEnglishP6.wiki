@@ -1,5 +1,5 @@
 ## # IssueTrackingDB.dbo.OutstandingIssuesForAllProducts
-=============================================
+
 
 **Author:**		Gaetan Pascreau
 
