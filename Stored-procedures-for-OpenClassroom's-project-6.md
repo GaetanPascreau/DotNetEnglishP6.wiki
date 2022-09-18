@@ -1,4 +1,4 @@
-## # IssueTrackingDB.dbo.OutstandingIssuesForAllProducts
+## IssueTrackingDB.dbo.OutstandingIssuesForAllProducts
 
 
 **Author:**		Gaetan Pascreau
