@@ -172,3 +172,28 @@ none.
 
 =============================================
 
+## IssueTrackingDB.dbo.OutstandingIssuesContainingKeywordForAProductInAllVersionsWithinDateRange
+
+
+**Author:**	Gaetan Pascreau
+
+**Create date:** 2022-09-16
+
+**Description:**	Get all outstanding issues containing a specified keyword in the title, within a date range, for a specific product in all of its versions.
+
+**Parameters:**	
+* @Product - (part of the) name of the product. Accepts nulls.
+* @Keyword - (part of the) keyword to look for in the IssueTitle column. Accepts nulls
+* @StartDate - date opening the range of IssueDate in which we look for the issue. Use the yyyy-mm-dd format. Accepts nulls.
+* @EndDate - date closing the range of IssueDate in which we look for the issue. Use the yyyy-mm-dd format. Accepts nulls.
+
+**Example:**
+* Execute the stored procedure.
+* In the newly opened window, enter "wannabe" as the value for the @Product parameter, "button" as the value for the @Keyword parameter, "2021-09-01" as the value for the @StartDate parameter, and "2022-04-30" as the value for the @EndDate parameter..
+* Click OK to run the procedure.
+* The procedure will search for any issue whose IssueName contains "wannabe" and whose IssueTitle contains "button", and whose IssueDate is comprised between "2021-09-01" and "2022-04-30".
+* The procedure will return a 1 outstanding issue for the product "Day Trader Wannabe" for the 09/01/2021 - 04/30/2022 period , ordered by version name, then by OS name, then by issue date.
+
+=============================================
+
+
