@@ -2,7 +2,9 @@
 =============================================
 
 **Author:**		Gaetan Pascreau
+
 **Create date:** 2022-09-16
+
 **Description:**	Get all outstanding issues from all products.
 
 **Parameters:**		
