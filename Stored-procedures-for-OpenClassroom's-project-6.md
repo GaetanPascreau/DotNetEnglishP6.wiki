@@ -52,9 +52,9 @@ none.
 
 **Example:**
 * Execute the stored procedure.
-* In the newly opened window, enter: "wannabe" as the value for the @Product parameter, and "1.0" as the value for the @Version parameter.
+* In the newly opened window, enter: "wannabe" as the value for the @Product parameter, and "1.2" as the value for the @Version parameter.
 * Click OK to run the procedure.
-* The procedure will search for any issue whose IssueName contains "wannabe".
-* The procedure will return a list of 8 outstanding issues for the product "Day Trader Wannabe".
+* The procedure will search for any issue whose IssueName contains "wannabe" and whose VersionName is 1.2.
+* The procedure will return a list of 4 outstanding issues for the product "Day Trader Wannabe" in version 1.2.
 
 =============================================
