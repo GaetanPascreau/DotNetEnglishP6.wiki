@@ -1,5 +1,6 @@
 # IssueTrackingDB.dbo.OutstandingIssuesForAllProducts
 =============================================
+
 **Author:**		Gaetan Pascreau
 **Create date:** 2022-09-16
 **Description:**	Get all outstanding issues from all products.
@@ -10,6 +11,7 @@ none.
 **Example:**
 Simply run the procedure, without entering any parameter.
 In the present case, it will return a list of 20 outstanding issues coming from all versions of all products.
+
 =============================================
 
 # IssueTrackingDB.dbo.OutstandingIssuesForAProductInAllVersions
