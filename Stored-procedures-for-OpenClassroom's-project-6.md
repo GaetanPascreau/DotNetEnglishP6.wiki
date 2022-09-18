@@ -19,13 +19,13 @@ none.
 # IssueTrackingDB.dbo.OutstandingIssuesForAProductInAllVersions
 =============================================
 
-**Author:	**	Gaetan Pascreau
+**Author:**	Gaetan Pascreau
 
 **Create date:** 2022-09-16
 
 **Description:**	Get all outstanding issues for a product in all of its versions.
 
-**Parameters:	**	
+**Parameters:**	
 * @Product - (part of the) name of the product. Accepts nulls.
 
 **Example:**
