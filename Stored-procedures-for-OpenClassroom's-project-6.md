@@ -30,10 +30,10 @@ none.
 
 **Example:**
 * Execute the stored procedure.
-* In the newly opened window, enter "wannabe" as the value for the @Product parameter.
+* In the newly opened window, enter "overlord" as the value for the @Product parameter.
 * Click OK to run the procedure.
-* The procedure will search for any issue whose IssueName contains "wannabe".
-* The procedure will return a list of 8 outstanding issues for the product "Day Trader Wannabe", ordered by version name, then by OS name, then by issue date.
+* The procedure will search for any issue whose IssueName contains "overlord".
+* The procedure will return a list of 5 outstanding issues for the product "Investment Overlord", ordered by version name, then by OS name, then by issue date.
 
 =============================================
 
@@ -52,10 +52,10 @@ none.
 
 **Example:**
 * Execute the stored procedure.
-* In the newly opened window, enter: "wannabe" as the value for the @Product parameter, and "1.2" as the value for the @Version parameter.
+* In the newly opened window, enter: "overlord" as the value for the @Product parameter, and "2.0" as the value for the @Version parameter.
 * Click OK to run the procedure.
-* The procedure will search for any issue whose IssueName contains "wannabe" and whose VersionName is 1.2.
-* The procedure will return a list of 4 outstanding issues for the product "Day Trader Wannabe" in version 1.2, ordered by OS name, then by issue date..
+* The procedure will search for any issue whose IssueName contains "overlord" and whose VersionName is 2.0.
+* The procedure will return a list of 2 outstanding issues for the product "Investment Overlord" in version 2.0, ordered by OS name, then by issue date..
 
 =============================================
 
@@ -78,4 +78,28 @@ none.
 * In the newly opened window, enter: "overlord" as the value for the @Product parameter, "2022-01-01" as the value for the @StartDate parameter, and "2022-9-30" as the value for the @EndDate parameter.
 * Click OK to run the procedure.
 * The procedure will search for any issue whose IssueName contains "overlord" and whose IssueDate is comprised between "2022-01-01" and "2022-09-30".
-* The procedure will return a list of 4 outstanding issues for the product "Investment Overlord" for the 01/01/2022 - 09/30/2022 period, ordered by version name, then by OS name, then by issue date..
+* The procedure will return a list of 4 outstanding issues for the product "Investment Overlord" for the 01/01/2022 - 09/30/2022 period, ordered by version name, then by OS name, then by issue date.
+
+=============================================
+
+## # IssueTrackingDB.dbo.OutstandingIssuesForAVersionOfAProductWithinDateRange
+
+
+**Author:**	Gaetan Pascreau
+
+**Create date:** 2022-09-16
+
+**Description:**	Get all outstanding issues within a date range, for a specific product in a specific version.
+
+**Parameters:**	
+* @Product - (part of the) name of the product. Accepts nulls.
+* @Version - version of the specified product (ex : 1.0). Accepts nulls.
+* @StartDate - date opening the range of IssueDate in which we look for the issue. Use the yyyy-mm-dd format. Accepts nulls.
+* @EndDate - date closing the range of IssueDate in which we look for the issue. Use the yyyy-mm-dd format. Accepts nulls.
+
+**Example:**
+* Execute the stored procedure.
+* In the newly opened window, enter: "overlord" as the value for the @Product parameter, "2.0" as the value for the @Version parameter, "2022-01-01" as the value for the @StartDate parameter, and "2022-9-30" as the value for the @EndDate parameter.
+* Click OK to run the procedure.
+* The procedure will search for any issue whose IssueName contains "overlord" and whose VersionName = '2.0' and whose IssueDate is comprised between "2022-01-01" and "2022-09-30".
+* The procedure will return a list of 2 outstanding issues for the product "Investment Overlord" in its 2.0 version, for the 01/01/2022 - 09/30/2022 period, ordered by OS name, then by issue date.
