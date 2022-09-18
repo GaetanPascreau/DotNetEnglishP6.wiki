@@ -11,8 +11,8 @@
 none.
 
 **Example:**
-Simply run the procedure, without entering any parameter.
-In the present case, it will return a list of 20 outstanding issues coming from all versions of all products.
+* Simply run the procedure, without entering any parameter.
+* In the present case, it will return a list of 20 outstanding issues coming from all versions of all products.
 
 =============================================
 
