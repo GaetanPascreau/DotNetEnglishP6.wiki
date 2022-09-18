@@ -122,7 +122,29 @@ none.
 * Execute the stored procedure.
 * In the newly opened window, enter: "button" as the value for the @Keyword parameter.
 * Click OK to run the procedure.
-* The procedure will search for any issue whose IssueTitle contains "button.
+* The procedure will search for any issue whose IssueTitle contains "button".
 * The procedure will return a list of 3 outstanding issues coming from all version of all products, ordered by product name, then by version name, then by OS name, then by issue date.
+
+=============================================
+
+## IssueTrackingDB.dbo.OutstandingIssuesContainingKeywordForASpecificProducInAllVersions
+
+
+**Author:**	Gaetan Pascreau
+
+**Create date:** 2022-09-16
+
+**Description:**	Get all outstanding issues containing given a keyword in the title, for a specific product in all of its versions.
+
+**Parameters:**	
+* @Product - (part of the) name of the product. Accepts nulls.
+* @Keyword - (part of the) keyword to look for in the IssueTitle column. Accepts nulls
+
+**Example:**
+* Execute the stored procedure.
+* In the newly opened window, enter "overlord" as the value for the @Product parameter, and "button" as the value for the @Keyword parameter.
+* Click OK to run the procedure.
+* The procedure will search for any issue whose IssueName contains "overlord" and whose IssueTitle contains "button".
+* The procedure will return a 1 outstanding issue for the product "Investment Overlord" (ordered by version name, then by OS name, then by issue date, when we return a list of issues).
 
 =============================================
