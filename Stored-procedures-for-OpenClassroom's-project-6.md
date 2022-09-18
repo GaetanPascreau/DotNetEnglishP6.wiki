@@ -103,3 +103,26 @@ none.
 * Click OK to run the procedure.
 * The procedure will search for any issue whose IssueName contains "overlord" and whose VersionName = '2.0' and whose IssueDate is comprised between "2022-01-01" and "2022-09-30".
 * The procedure will return a list of 2 outstanding issues for the product "Investment Overlord" in its 2.0 version, for the 01/01/2022 - 09/30/2022 period, ordered by OS name, then by issue date.
+
+=============================================
+
+## IssueTrackingDB.dbo.OutstandingIssuesContainingKeywordForAllProducts
+
+
+**Author:**		Gaetan Pascreau
+
+**Create date:** 2022-09-16
+
+**Description:**	Get all outstanding issues containing a keyword in the title from all products.
+
+**Parameters:**		
+* @Keyword - (part of the) keyword to look for in the IssueTitle column. Accepts nulls
+
+**Example:**
+* Execute the stored procedure.
+* In the newly opened window, enter: "button" as the value for the @Keyword parameter.
+* Click OK to run the procedure.
+* The procedure will search for any issue whose IssueTitle contains "button.
+* The procedure will return a list of 3 outstanding issues coming from all version of all products, ordered by product name, then by version name, then by OS name, then by issue date.
+
+=============================================
