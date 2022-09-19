@@ -221,4 +221,20 @@ none.
 
 =============================================
 
+## IssueTrackingDB.dbo.ResolvedIssuesForAllProducts
 
+
+**Author:**		Gaetan Pascreau
+
+**Create date:** 2022-09-16
+
+**Description:**	Get all resolved issues for all products.
+
+**Parameters:**		
+none.
+
+**Example:**
+* Simply run the procedure, without entering any parameter.
+* In the present case, it will return a list of 35 resolved issues coming from all versions of all products, ordered by product name, then by version name, then by OS name, then by issue date.
+
+=============================================
