@@ -304,3 +304,27 @@ none.
 * The procedure will return a list of 6 resolved issues for the product "Investment Overlord" for the 01/01/2022 - 09/30/2022 period, ordered by version name, then by OS name, then by issue date.
 
 =============================================
+
+## IssueTrackingDB.dbo.ResolvedIssuesForAVersionOfAProductWithinDateRange
+
+
+**Author:**	Gaetan Pascreau
+
+**Create date:** 2022-09-16
+
+**Description:**	Get all resolved issues within a date range, for a specific product in a specific version.
+
+**Parameters:**	
+* @Product - (part of the) name of the product. Accepts nulls.
+* @Version - version of the specified product (ex : 1.0). Accepts nulls.
+* @StartDate - date opening the range of IssueDate in which we look for the issue. Use the yyyy-mm-dd format. Accepts nulls.
+* @EndDate - date closing the range of IssueDate in which we look for the issue. Use the yyyy-mm-dd format. Accepts nulls.
+
+**Example:**
+* Execute the stored procedure.
+* In the newly opened window, enter: "overlord" as the value for the @Product parameter, "2.0" as the value for the @Version parameter, "2022-01-01" as the value for the @StartDate parameter, and "2022-9-30" as the value for the @EndDate parameter.
+* Click OK to run the procedure.
+* The procedure will search for any resolved issue whose ProductName contains "overlord" and whose VersionName = '2.0' and whose IssueDate is comprised between "2022-01-01" and "2022-09-30".
+* The procedure will return a list of 3 resolved issues for the product "Investment Overlord" in its 2.0 version, for the 01/01/2022 - 09/30/2022 period, ordered by OS name, then by issue date.
+
+=============================================
