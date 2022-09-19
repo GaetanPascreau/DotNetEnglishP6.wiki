@@ -371,3 +371,28 @@ none.
 * The procedure will return a 1 resolved issue coming from all version of the product "Investment Overlord" (ordered by version name, then by OS name, then by issue date, when we return a list of issues).
 
 =============================================
+
+=============================================
+
+## IssueTrackingDB.dbo.ResolvedIssuesContainingKeywordForAVersionOfAProduct
+
+
+**Author:**	Gaetan Pascreau
+
+**Create date:** 2022-09-16
+
+**Description:**	Get all resolved issues containing a specified keyword, for a specific product in a specific version.
+
+**Parameters:**	
+* @Product - (part of the) name of the product. Accepts nulls.
+* @Version - version of the specified product (ex : 1.0). Accepts nulls.
+* @Keyword - (part of the) keyword to look for in the IssueTitle column. Accepts nulls
+
+**Example:**
+* Execute the stored procedure.
+* In the newly opened window, enter "wannabe" as the value for the @Product parameter, "1.1" as the value for the @Version parameter, and "button" as the value for the @Keyword parameter.
+* Click OK to run the procedure.
+* The procedure will search for any resolved issue whose ProductName contains "wannabe" and whose VersionName is "1.1", and whose IssueTitle contains "button".
+* The procedure will return a 1 resolved issue for the product "Day Trader Wannabe" in version 1.1 (ordered by by OS name, then by issue date, when we return a list of issues).
+
+=============================================
