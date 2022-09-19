@@ -235,7 +235,7 @@ none.
 
 **Example:**
 * Simply run the procedure, without entering any parameter.
-* In the present case, it will return a list of 35 resolved issues coming from all versions of all products, ordered by product name, then by version name, then by OS name, then by issue date.
+* In the present case, it will return a list of 35 resolved issues, with their solution, coming from all versions of all products, ordered by product name, then by version name, then by OS name, then by issue date.
 
 =============================================
 
@@ -256,7 +256,7 @@ none.
 * In the newly opened window, enter "overlord" as the value for the @Product parameter.
 * Click OK to run the procedure.
 * The procedure will search for any resolved issue whose ProductName contains "overlord".
-* The procedure will return a list of 9 resolved issues for the product "Investment Overlord", ordered by version name, then by OS name, then by issue date.
+* The procedure will return a list of 9 resolved issues, with their solution, for the product "Investment Overlord", ordered by version name, then by OS name, then by issue date.
 
 =============================================
 
@@ -278,7 +278,7 @@ none.
 * In the newly opened window, enter: "overlord" as the value for the @Product parameter, and "2.0" as the value for the @Version parameter.
 * Click OK to run the procedure.
 * The procedure will search for any resolved issue whose ProductName contains "overlord" and whose VersionName is 2.0.
-* The procedure will return a list of 3 resolved issues for the product "Investment Overlord" in version 2.0, ordered by OS name, then by issue date..
+* The procedure will return a list of 3 resolved issues, with their solution, for the product "Investment Overlord" in version 2.0, ordered by OS name, then by issue date..
 
 =============================================
 
@@ -301,7 +301,7 @@ none.
 * In the newly opened window, enter: "overlord" as the value for the @Product parameter, "2022-01-01" as the value for the @StartDate parameter, and "2022-9-30" as the value for the @EndDate parameter.
 * Click OK to run the procedure.
 * The procedure will search for any resolved issue whose ProductName contains "overlord" and whose IssueDate is comprised between "2022-01-01" and "2022-09-30".
-* The procedure will return a list of 6 resolved issues for the product "Investment Overlord" for the 01/01/2022 - 09/30/2022 period, ordered by version name, then by OS name, then by issue date.
+* The procedure will return a list of 6 resolved issues, with their solution, for the product "Investment Overlord" for the 01/01/2022 - 09/30/2022 period, ordered by version name, then by OS name, then by issue date.
 
 =============================================
 
@@ -325,6 +325,49 @@ none.
 * In the newly opened window, enter: "overlord" as the value for the @Product parameter, "2.0" as the value for the @Version parameter, "2022-01-01" as the value for the @StartDate parameter, and "2022-9-30" as the value for the @EndDate parameter.
 * Click OK to run the procedure.
 * The procedure will search for any resolved issue whose ProductName contains "overlord" and whose VersionName = '2.0' and whose IssueDate is comprised between "2022-01-01" and "2022-09-30".
-* The procedure will return a list of 3 resolved issues for the product "Investment Overlord" in its 2.0 version, for the 01/01/2022 - 09/30/2022 period, ordered by OS name, then by issue date.
+* The procedure will return a list of 3 resolved issues, with their solution, for the product "Investment Overlord" in its 2.0 version, for the 01/01/2022 - 09/30/2022 period, ordered by OS name, then by issue date.
+
+=============================================
+
+## IssueTrackingDB.dbo.ResolvedIssuesContainingKeywordForAllProducts
+
+
+**Author:**		Gaetan Pascreau
+
+**Create date:** 2022-09-16
+
+**Description:**	Get all resolved issues containing a given keyword in the title, from all Products.
+
+**Parameters:**		
+* @Keyword - (part of the) keyword to look for in the IssueTitle column. Accepts nulls
+
+**Example:**
+* Execute the stored procedure.
+* In the newly opened window, enter: "button" as the value for the @Keyword parameter.
+* Click OK to run the procedure.
+* The procedure will search for any resolved issue whose IssueTitle contains "button".
+* The procedure will return a list of 3 resolved issues, with their solution, coming from all version of all products, ordered by product name, then by version name, then by OS name, then by issue date.
+
+=============================================
+
+## IssueTrackingDB.dbo.ResolvedIssuesContainingKeywordForASpecificProductInAllVersions
+
+
+**Author:**	Gaetan Pascreau
+
+**Create date:** 2022-09-16
+
+**Description:**	Get all resolved issues containing given a keyword in the title, for a specific product in all of its versions.
+
+**Parameters:**	
+* @Product - (part of the) name of the product. Accepts nulls.
+* @Keyword - (part of the) keyword to look for in the IssueTitle column. Accepts nulls
+
+**Example:**
+* Execute the stored procedure.
+* In the newly opened window, enter "overlord" as the value for the @Product parameter, and "button" as the value for the @Keyword parameter.
+* Click OK to run the procedure.
+* The procedure will search for any resolved issue whose ProductName contains "overlord" and whose IssueTitle contains "button".
+* The procedure will return a 1 resolved issue coming from all version of the product "Investment Overlord" (ordered by version name, then by OS name, then by issue date, when we return a list of issues).
 
 =============================================
