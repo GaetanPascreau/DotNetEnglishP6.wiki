@@ -238,3 +238,24 @@ none.
 * In the present case, it will return a list of 35 resolved issues coming from all versions of all products, ordered by product name, then by version name, then by OS name, then by issue date.
 
 =============================================
+
+## IssueTrackingDB.dbo.ResolvedIssuesForAProductInAllVersions
+
+
+**Author:**	Gaetan Pascreau
+
+**Create date:** 2022-09-16
+
+**Description:**	Get all resolved issues for a product in all of its versions.
+
+**Parameters:**	
+* @Product - (part of the) name of the product. Accepts nulls.
+
+**Example:**
+* Execute the stored procedure.
+* In the newly opened window, enter "overlord" as the value for the @Product parameter.
+* Click OK to run the procedure.
+* The procedure will search for any issue whose ProductName contains "overlord".
+* The procedure will return a list of 9 resolved issues for the product "Investment Overlord", ordered by version name, then by OS name, then by issue date.
+
+=============================================
