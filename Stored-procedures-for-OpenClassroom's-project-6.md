@@ -23,7 +23,7 @@ none.
 
 **Create date:** 2022-09-16
 
-**Description:**	Get all outstanding issues for a product in all of its versions.
+**Description:**	Get all outstanding issues for a specific product in all of its versions.
 
 **Parameters:**	
 * @Product - (part of the) name of the product. Accepts nulls.
@@ -32,7 +32,7 @@ none.
 * Execute the stored procedure.
 * In the newly opened window, enter "overlord" as the value for the @Product parameter.
 * Click OK to run the procedure.
-* The procedure will search for any issue whose IssueName contains "overlord".
+* The procedure will search for any issue whose ProductName contains "overlord".
 * The procedure will return a list of 5 outstanding issues for the product "Investment Overlord", ordered by version name, then by OS name, then by issue date.
 
 =============================================
@@ -54,7 +54,7 @@ none.
 * Execute the stored procedure.
 * In the newly opened window, enter: "overlord" as the value for the @Product parameter, and "2.0" as the value for the @Version parameter.
 * Click OK to run the procedure.
-* The procedure will search for any issue whose IssueName contains "overlord" and whose VersionName is 2.0.
+* The procedure will search for any issue whose ProductName contains "overlord" and whose VersionName is 2.0.
 * The procedure will return a list of 2 outstanding issues for the product "Investment Overlord" in version 2.0, ordered by OS name, then by issue date..
 
 =============================================
@@ -66,7 +66,7 @@ none.
 
 **Create date:** 2022-09-16
 
-**Description:**	Get all outstanding issues within a date range, for a product in all of its versions.
+**Description:**	Get all outstanding issues within a date range, for a specific product in all of its versions.
 
 **Parameters:**	
 * @Product - (part of the) name of the product. Accepts nulls.
@@ -77,7 +77,7 @@ none.
 * Execute the stored procedure.
 * In the newly opened window, enter: "overlord" as the value for the @Product parameter, "2022-01-01" as the value for the @StartDate parameter, and "2022-9-30" as the value for the @EndDate parameter.
 * Click OK to run the procedure.
-* The procedure will search for any issue whose IssueName contains "overlord" and whose IssueDate is comprised between "2022-01-01" and "2022-09-30".
+* The procedure will search for any issue whose ProductName contains "overlord" and whose IssueDate is comprised between "2022-01-01" and "2022-09-30".
 * The procedure will return a list of 4 outstanding issues for the product "Investment Overlord" for the 01/01/2022 - 09/30/2022 period, ordered by version name, then by OS name, then by issue date.
 
 =============================================
@@ -101,7 +101,7 @@ none.
 * Execute the stored procedure.
 * In the newly opened window, enter: "overlord" as the value for the @Product parameter, "2.0" as the value for the @Version parameter, "2022-01-01" as the value for the @StartDate parameter, and "2022-9-30" as the value for the @EndDate parameter.
 * Click OK to run the procedure.
-* The procedure will search for any issue whose IssueName contains "overlord" and whose VersionName = '2.0' and whose IssueDate is comprised between "2022-01-01" and "2022-09-30".
+* The procedure will search for any issue whose ProductName contains "overlord" and whose VersionName = '2.0' and whose IssueDate is comprised between "2022-01-01" and "2022-09-30".
 * The procedure will return a list of 2 outstanding issues for the product "Investment Overlord" in its 2.0 version, for the 01/01/2022 - 09/30/2022 period, ordered by OS name, then by issue date.
 
 =============================================
@@ -113,7 +113,7 @@ none.
 
 **Create date:** 2022-09-16
 
-**Description:**	Get all outstanding issues containing a keyword in the title from all products.
+**Description:**	Get all outstanding issues containing a given keyword in the title, from all products.
 
 **Parameters:**		
 * @Keyword - (part of the) keyword to look for in the IssueTitle column. Accepts nulls
@@ -144,7 +144,7 @@ none.
 * Execute the stored procedure.
 * In the newly opened window, enter "overlord" as the value for the @Product parameter, and "button" as the value for the @Keyword parameter.
 * Click OK to run the procedure.
-* The procedure will search for any issue whose IssueName contains "overlord" and whose IssueTitle contains "button".
+* The procedure will search for any issue whose ProductName contains "overlord" and whose IssueTitle contains "button".
 * The procedure will return a 1 outstanding issue coming from all version of the product "Investment Overlord" (ordered by version name, then by OS name, then by issue date, when we return a list of issues).
 
 =============================================
@@ -167,8 +167,8 @@ none.
 * Execute the stored procedure.
 * In the newly opened window, enter "wannabe" as the value for the @Product parameter, "1.2" as the value for the @Version parameter, and "button" as the value for the @Keyword parameter.
 * Click OK to run the procedure.
-* The procedure will search for any issue whose IssueName contains "wannabe" and whose VersionName is "1.2", and whose IssueTitle contains "button".
-* The procedure will return a 1 outstanding issue for the product "Day Trader Wannabe" in version 1.2, ordered by by OS name, then by issue date.
+* The procedure will search for any issue whose ProductName contains "wannabe" and whose VersionName is "1.2", and whose IssueTitle contains "button".
+* The procedure will return a 1 outstanding issue for the product "Day Trader Wannabe" in version 1.2 (ordered by by OS name, then by issue date, when we return a list of issues).
 
 =============================================
 
@@ -191,8 +191,8 @@ none.
 * Execute the stored procedure.
 * In the newly opened window, enter "wannabe" as the value for the @Product parameter, "button" as the value for the @Keyword parameter, "2021-09-01" as the value for the @StartDate parameter, and "2022-04-30" as the value for the @EndDate parameter..
 * Click OK to run the procedure.
-* The procedure will search for any issue whose IssueName contains "wannabe" and whose IssueTitle contains "button", and whose IssueDate is comprised between "2021-09-01" and "2022-04-30".
-* The procedure will return a 1 outstanding issue for the product "Day Trader Wannabe" for the 09/01/2021 - 04/30/2022 period , ordered by version name, then by OS name, then by issue date.
+* The procedure will search for any issue whose ProductName contains "wannabe" and whose IssueTitle contains "button", and whose IssueDate is comprised between "2021-09-01" and "2022-04-30".
+* The procedure will return a 1 outstanding issue for the product "Day Trader Wannabe" for the 09/01/2021 - 04/30/2022 period (ordered by version name, then by OS name, then by issue date, when we return a list of issues).
 
 =============================================
 
@@ -216,8 +216,8 @@ none.
 * Execute the stored procedure.
 * In the newly opened window, enter "wannabe" as the value for the @Product parameter, "1.1" as the value of the VersionName parameter, "button" as the value for the @Keyword parameter, "2021-09-01" as the value for the @StartDate parameter, and "2022-04-30" as the value for the @EndDate parameter.
 * Click OK to run the procedure.
-* The procedure will search for any issue whose IssueName contains "wannabe" and whose version is "1.1", and whose IssueTitle contains "button", and whose IssueDate is comprised between "2021-09-01" and "2022-04-30".
-* The procedure will return a 1 outstanding issue for the product "Day Trader Wannabe" in version 1.1 for the 09/01/2021 - 04/30/2022 period , ordered by OS name, then by issue date.
+* The procedure will search for any issue whose ProductName contains "wannabe" and whose version is "1.1", and whose IssueTitle contains "button", and whose IssueDate is comprised between "2021-09-01" and "2022-04-30".
+* The procedure will return a 1 outstanding issue for the product "Day Trader Wannabe" in version 1.1 for the 09/01/2021 - 04/30/2022 period (ordered by OS name, then by issue date, when we return a list of issues).
 
 =============================================
 
