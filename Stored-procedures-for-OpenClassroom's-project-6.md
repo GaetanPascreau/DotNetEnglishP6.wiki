@@ -259,3 +259,25 @@ none.
 * The procedure will return a list of 9 resolved issues for the product "Investment Overlord", ordered by version name, then by OS name, then by issue date.
 
 =============================================
+
+## IssueTrackingDB.dbo.ResolvedIssuesForAVersionOfAProduct
+
+
+**Author:**	Gaetan Pascreau
+
+**Create date:** 2022-09-16
+
+**Description:**	Get all resolved issues for a specific product in a specific version.
+
+**Parameters:**	
+* @Product - (part of the) name of the product. Accepts nulls.
+* @Version - version of the specified product (ex : 1.0). Accepts nulls.
+
+**Example:**
+* Execute the stored procedure.
+* In the newly opened window, enter: "overlord" as the value for the @Product parameter, and "2.0" as the value for the @Version parameter.
+* Click OK to run the procedure.
+* The procedure will search for any resolved issue whose ProductName contains "overlord" and whose VersionName is 2.0.
+* The procedure will return a list of 3 resolved issues for the product "Investment Overlord" in version 2.0, ordered by OS name, then by issue date..
+
+=============================================
