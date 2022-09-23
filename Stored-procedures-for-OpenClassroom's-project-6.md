@@ -1,5 +1,5 @@
 ## Entity Relationship Diagram for IssueTrackingDB
-
+![ERD for IssueTrackingDB](https://raw.githubusercontent.com/GaetanPascreau/DotNetEnglishP6/main/P6_01_deliverable1.PNG)
 
 
 ## IssueTrackingDB.dbo.OutstandingIssuesForAllProducts
