@@ -223,8 +223,8 @@ none.
 * The procedure will search for any outstanding issue whose ProductName contains "wannabe" and whose version is "1.1", and whose IssueTitle contains "button", and whose IssueDate is comprised between "2021-09-01" and "2022-04-30".
 * The procedure will return a 1 outstanding issue for the product "Day Trader Wannabe" in version 1.1 for the 09/01/2021 - 04/30/2022 period (ordered by OS name, then by issue date, when we return a list of issues).
 
-=============================================
-=============================================
+===========================================
+===========================================
 
 ## 11) ResolvedIssuesForAllProducts
 
