@@ -2,7 +2,7 @@
 ![ERD for IssueTrackingDB](https://raw.githubusercontent.com/GaetanPascreau/DotNetEnglishP6/main/P6_01_deliverable1.PNG)
 
 
-## IssueTrackingDB.dbo.OutstandingIssuesForAllProducts
+## 1) OutstandingIssuesForAllProducts
 
 
 **Author:**		Gaetan Pascreau
@@ -20,7 +20,7 @@ none.
 
 =============================================
 
-## IssueTrackingDB.dbo.OutstandingIssuesForAProductInAllVersions
+## 2) OutstandingIssuesForAProductInAllVersions
 
 
 **Author:**	Gaetan Pascreau
@@ -41,7 +41,7 @@ none.
 
 =============================================
 
-## IssueTrackingDB.dbo.OutstandingIssuesForAVersionOfAProduct
+## 3) OutstandingIssuesForAVersionOfAProduct
 
 
 **Author:**	Gaetan Pascreau
@@ -63,7 +63,7 @@ none.
 
 =============================================
 
-## IssueTrackingDB.dbo.OutstandingIssuesForAProductInAllVersionsWithinDateRange
+## 4) OutstandingIssuesForAProductInAllVersionsWithinDateRange
 
 
 **Author:**	Gaetan Pascreau
@@ -86,7 +86,7 @@ none.
 
 =============================================
 
-## IssueTrackingDB.dbo.OutstandingIssuesForAVersionOfAProductWithinDateRange
+## 5) OutstandingIssuesForAVersionOfAProductWithinDateRange
 
 
 **Author:**	Gaetan Pascreau
@@ -110,7 +110,7 @@ none.
 
 =============================================
 
-## IssueTrackingDB.dbo.OutstandingIssuesContainingKeywordForAllProducts
+## 6) OutstandingIssuesContainingKeywordForAllProducts
 
 
 **Author:**		Gaetan Pascreau
@@ -131,7 +131,7 @@ none.
 
 =============================================
 
-## IssueTrackingDB.dbo.OutstandingIssuesContainingKeywordForASpecificProducInAllVersions
+## 7) OutstandingIssuesContainingKeywordForASpecificProducInAllVersions
 
 
 **Author:**	Gaetan Pascreau
@@ -153,7 +153,7 @@ none.
 
 =============================================
 
-## IssueTrackingDB.dbo.OutstandingIssuesContainingKeywordForAVersionOfAProduct
+## 8) OutstandingIssuesContainingKeywordForAVersionOfAProduct
 
 
 **Author:**	Gaetan Pascreau
@@ -176,14 +176,14 @@ none.
 
 =============================================
 
-## IssueTrackingDB.dbo.ResolvedIssuesContainingKeywordForAProductInAllVersionsWithinDateRange
+## 9) OutstandingIssuesContainingKeywordForAProductInAllVersionsWithinDateRange
 
 
 **Author:**	Gaetan Pascreau
 
 **Create date:** 2022-09-16
 
-**Description:**	Get all resolved issues containing a specified keyword in the title, within a date range, for a specific product in all of its versions.
+**Description:**	Get all outstanding issues containing a specified keyword in the title, within a date range, for a specific product in all of its versions.
 
 **Parameters:**	
 * @Product - (part of the) name of the product. Accepts nulls.
@@ -195,12 +195,12 @@ none.
 * Execute the stored procedure.
 * In the newly opened window, enter "wannabe" as the value for the @Product parameter, "button" as the value for the @Keyword parameter, "2021-09-01" as the value for the @StartDate parameter, and "2022-04-30" as the value for the @EndDate parameter..
 * Click OK to run the procedure.
-* The procedure will search for any resolved issue whose ProductName contains "wannabe" and whose IssueTitle contains "button", and whose IssueDate is comprised between "2021-09-01" and "2022-04-30".
-* The procedure will return a 1 resolved issue for the product "Day Trader Wannabe" for the 09/01/2021 - 04/30/2022 period (ordered by version name, then by OS name, then by issue date, when we return a list of issues).
+* The procedure will search for any outstanding issue whose ProductName contains "wannabe" and whose IssueTitle contains "button", and whose IssueDate is comprised between "2021-09-01" and "2022-04-30".
+* The procedure will return a 1 outstanding issue for the product "Day Trader Wannabe" for the 09/01/2021 - 04/30/2022 period (ordered by version name, then by OS name, then by issue date, when we return a list of issues).
 
 =============================================
 
-## IssueTrackingDB.dbo.OutstandingIssuesContainingKeywordForAVersionOfAProductWithinDateRange
+## 10) OutstandingIssuesContainingKeywordForAVersionOfAProductWithinDateRange
 
 
 **Author:**	Gaetan Pascreau
@@ -226,7 +226,7 @@ none.
 =============================================
 =============================================
 
-## IssueTrackingDB.dbo.ResolvedIssuesForAllProducts
+## 11) ResolvedIssuesForAllProducts
 
 
 **Author:**		Gaetan Pascreau
@@ -244,7 +244,7 @@ none.
 
 =============================================
 
-## IssueTrackingDB.dbo.ResolvedIssuesForAProductInAllVersions
+## 12) ResolvedIssuesForAProductInAllVersions
 
 
 **Author:**	Gaetan Pascreau
@@ -265,7 +265,7 @@ none.
 
 =============================================
 
-## IssueTrackingDB.dbo.ResolvedIssuesForAVersionOfAProduct
+## 13) ResolvedIssuesForAVersionOfAProduct
 
 
 **Author:**	Gaetan Pascreau
@@ -287,7 +287,7 @@ none.
 
 =============================================
 
-## IssueTrackingDB.dbo.ResolvedIssuesForAProductInAllVersionWithinDateRange
+## 14) ResolvedIssuesForAProductInAllVersionWithinDateRange
 
 
 **Author:**	Gaetan Pascreau
@@ -310,7 +310,7 @@ none.
 
 =============================================
 
-## IssueTrackingDB.dbo.ResolvedIssuesForAVersionOfAProductWithinDateRange
+## 15) ResolvedIssuesForAVersionOfAProductWithinDateRange
 
 
 **Author:**	Gaetan Pascreau
@@ -334,7 +334,7 @@ none.
 
 =============================================
 
-## IssueTrackingDB.dbo.ResolvedIssuesContainingKeywordForAllProducts
+## 16) ResolvedIssuesContainingKeywordForAllProducts
 
 
 **Author:**		Gaetan Pascreau
@@ -355,7 +355,7 @@ none.
 
 =============================================
 
-## IssueTrackingDB.dbo.ResolvedIssuesContainingKeywordForASpecificProductInAllVersions
+## 17) ResolvedIssuesContainingKeywordForASpecificProductInAllVersions
 
 
 **Author:**	Gaetan Pascreau
@@ -377,7 +377,7 @@ none.
 
 =============================================
 
-## IssueTrackingDB.dbo.ResolvedIssuesContainingKeywordForAVersionOfAProduct
+## 18) ResolvedIssuesContainingKeywordForAVersionOfAProduct
 
 
 **Author:**	Gaetan Pascreau
@@ -400,7 +400,7 @@ none.
 
 =============================================
 
-## IssueTrackingDB.dbo.ResolvedIssuesContainingKeywordForAProductInAllVersionsWithinDateRange
+## 19) ResolvedIssuesContainingKeywordForAProductInAllVersionsWithinDateRange
 
 
 **Author:**	Gaetan Pascreau
@@ -424,7 +424,7 @@ none.
 
 =============================================
 
-## IssueTrackingDB.dbo.ResolvedIssuesContainingKeywordForAVersionOfAProductWithinDateRange
+## 20) ResolvedIssuesContainingKeywordForAVersionOfAProductWithinDateRange
 
 
 **Author:**	Gaetan Pascreau
