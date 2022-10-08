@@ -79,7 +79,7 @@ none.
 
 **Example:**
 * Execute the stored procedure.
-* In the newly opened window, enter: "overlord" as the value for the @Product parameter, "2022-01-01" as the value for the @StartDate parameter, and "2022-9-30" as the value for the @EndDate parameter.
+* In the newly opened window, enter: "overlord" as the value for the @Product parameter, "2022-01-01" as the value for the @StartDate parameter, and "2022-09-30" as the value for the @EndDate parameter.
 * Click OK to run the procedure.
 * The procedure will search for any outstanding issue whose ProductName contains "overlord" and whose IssueDate is comprised between "2022-01-01" and "2022-09-30".
 * The procedure will return a list of 4 outstanding issues for the product "Investment Overlord" for the 01/01/2022 - 09/30/2022 period, ordered by version name, then by OS name, then by issue date.
@@ -103,7 +103,7 @@ none.
 
 **Example:**
 * Execute the stored procedure.
-* In the newly opened window, enter: "overlord" as the value for the @Product parameter, "2.0" as the value for the @Version parameter, "2022-01-01" as the value for the @StartDate parameter, and "2022-9-30" as the value for the @EndDate parameter.
+* In the newly opened window, enter: "overlord" as the value for the @Product parameter, "2.0" as the value for the @Version parameter, "2022-01-01" as the value for the @StartDate parameter, and "2022-09-30" as the value for the @EndDate parameter.
 * Click OK to run the procedure.
 * The procedure will search for any outstanding issue whose ProductName contains "overlord" and whose VersionName = '2.0' and whose IssueDate is comprised between "2022-01-01" and "2022-09-30".
 * The procedure will return a list of 2 outstanding issues for the product "Investment Overlord" in its 2.0 version, for the 01/01/2022 - 09/30/2022 period, ordered by OS name, then by issue date.
